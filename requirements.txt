@@ -1,10 +1,9 @@
-langchain
- langchain-groq
- langchain-community
- langchain-core
- python-telegram-bot
- streamlit
- supabase
- python-dotenv
- tavily-python
- pandas
+langchain==1.0.2
+langchain-core>=1.0.0
+langchain-groq==1.0.0
+python-telegram-bot>=20.0
+streamlit
+supabase
+python-dotenv
+tavily-python
+pandas
